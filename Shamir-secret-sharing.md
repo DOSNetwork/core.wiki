@@ -20,7 +20,9 @@
 
 # Good Article
   [WIKI-Shamir's Secret Sharing](https://en.wikipedia.org/wiki/Shamir%27s_Secret_Sharing)
+
   [Secret Sharing and Threshold Signatures with BLS](https://blog.dash.org/secret-sharing-and-threshold-signatures-with-bls-954d1587b5f)
+
   [Berkeley lecture - Secret sharing](https://people.eecs.berkeley.edu/~daw/teaching/cs276-s04/22.pdf)
 # Paper
   How to Share a sSecret
