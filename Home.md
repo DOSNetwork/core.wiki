@@ -7,7 +7,7 @@ Welcome to the core-lib wiki!
    * BLS
    * Threshold BLS
 3. Secrete Share
-   * Shamir
+   * [Shamir](https://github.com/DOSNetwork/core-lib/wiki/Shamir-secret-sharing)
 4. Verifiable Secret Sharing
    * Feldman
 5. Distributed Key Generation
