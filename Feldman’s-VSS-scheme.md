@@ -24,6 +24,5 @@
   [Understanding Feldman's VSS with a simple example](https://crypto.stackexchange.com/questions/6637/understanding-feldmans-vss-with-a-simple-example)
 
 # Paper
-  How to Share a sSecret
   Paper : [A Practical (Non-interactive) Publicly Verifiable
 Secret Sharing Scheme](https://eprint.iacr.org/2010/495.pdf)
