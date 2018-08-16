@@ -1,8 +1,8 @@
 # Code
   https://github.com/DOSNetwork/core-lib/blob/dev_dkg/share/poly.go
 # API
-    (secret,n,t)          -> NewPriPoly    -> coeffs[0..t-1]
-    (secret shares[],n,t) -> RecoverSecret -> secret
+    (secret,n,t)   -> NewPriPoly    -> coeffs[0..t-1]
+    (shares[],n,t) -> RecoverSecret -> secret
 # Example
     import (
         "github.com/DOSNetwork/core-lib/suites"
