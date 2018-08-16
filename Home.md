@@ -10,7 +10,7 @@ Welcome to the core-lib wiki!
 3. Secrete Share
    * [Shamir](https://github.com/DOSNetwork/core-lib/wiki/Shamir-secret-sharing)
 4. Verifiable Secret Sharing
-   * Feldman
+   * [Feldman](https://github.com/DOSNetwork/core-lib/wiki/Feldman%E2%80%99s-VSS-scheme)
 5. Distributed Key Generation
    * Pedersen
 6. Distributed Random Number Generation
