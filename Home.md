@@ -1,4 +1,4 @@
-Welcome to the core-lib wiki!
+Welcome to the DOS core protocol wiki!
 # cryptography
 1. Elliptic Curve
    * Edwards25519
